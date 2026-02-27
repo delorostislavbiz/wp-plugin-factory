@@ -24,7 +24,7 @@ A Claude Code framework that spawns a team of 5 AI agents to collaboratively bui
 ### Quick Install (symlinks)
 
 ```bash
-git clone https://github.com/rfrfrfrf/wp-plugin-team.git
+git clone https://github.com/delorostislavbiz/wp-plugin-factory.git
 cd wp-plugin-team
 chmod +x install.sh
 ./install.sh
